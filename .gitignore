@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+# Packages
+*.nupkg
+*.snupkg
+**/packages/
+**/node_modules/
+
+# Rider
+.idea/
+*.iml
+
+# Misc
+*.log
+*.bak
+*.tmp
+*.pdb
+*.exe
